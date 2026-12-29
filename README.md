@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @OvernightSolo, AKA Scott Sterling.
+- 👋 Hi, I'm Scott Sterling AKA @OvernightSolo.
 - 👀 I’m in the process of ... becoming a data analysis ninja, playing chamber music on cello, and being less of a cynic.
 - 🌱 I’m currently ... learning French, full stack web development, and data analytics.
-- 💞️ I’m looking to collaborate on ... well, just about anything.
+- 💞️ I’m looking to collaborate on ... well, just about anything, so message me and let's get it started.
 - 📫 How to reach me ... sterlingtx75@gmail.com or LinkedIn.
 
 <!---
